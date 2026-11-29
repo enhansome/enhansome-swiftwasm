@@ -16,10 +16,10 @@
             "language": "C++",
             "license": "Apache-2.0",
             "last_commit": "2026-11-23T13:45:02Z",
-            "open_issues": 346,
+            "open_issues": 347,
             "owner": "google",
             "repo": "flatbuffers",
-            "stars": 26668,
+            "stars": 26670,
             "topics": [
               "c",
               "c-plus-plus",
@@ -196,8 +196,8 @@
             "id": 97854006,
             "language": "Swift",
             "license": "MIT",
-            "last_commit": "2026-11-28T13:37:20Z",
-            "open_issues": 29,
+            "last_commit": "2026-11-29T20:38:09Z",
+            "open_issues": 32,
             "owner": "swiftwasm",
             "repo": "WasmKit",
             "stars": 525,
@@ -626,7 +626,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:38:02.681Z",
+    "last_updated": "2026-11-29T21:38:10.420Z",
     "original_repository_info": {
       "archived": false,
       "description": "A community-driven curated list of SwiftWasm projects and content",

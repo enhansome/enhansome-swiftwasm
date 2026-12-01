@@ -15,11 +15,11 @@
             "id": 19953044,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-23T13:45:02Z",
-            "open_issues": 347,
+            "last_commit": "2026-11-30T05:30:13Z",
+            "open_issues": 351,
             "owner": "google",
             "repo": "flatbuffers",
-            "stars": 26670,
+            "stars": 26675,
             "topics": [
               "c",
               "c-plus-plus",
@@ -61,7 +61,7 @@
             "open_issues": 127,
             "owner": "TokamakUI",
             "repo": "Tokamak",
-            "stars": 2831,
+            "stars": 2830,
             "topics": [
               "data-binding",
               "dom",
@@ -92,7 +92,7 @@
             "open_issues": 51,
             "owner": "swiftwasm",
             "repo": "JavaScriptKit",
-            "stars": 992,
+            "stars": 993,
             "topics": [
               "javascript",
               "swift",
@@ -144,7 +144,7 @@
             "open_issues": 1,
             "owner": "swift-cloud",
             "repo": "Compute",
-            "stars": 94,
+            "stars": 95,
             "topics": [
               "fastly",
               "swift",
@@ -200,7 +200,7 @@
             "open_issues": 32,
             "owner": "swiftwasm",
             "repo": "WasmKit",
-            "stars": 525,
+            "stars": 527,
             "topics": [
               "swift",
               "swiftwasm",
@@ -626,7 +626,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:38:10.420Z",
+    "last_updated": "2026-12-01T04:33:44.754Z",
     "original_repository_info": {
       "archived": false,
       "description": "A community-driven curated list of SwiftWasm projects and content",
